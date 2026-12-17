@@ -3,106 +3,83 @@
 </p>
 
 <p align="center">
-  <strong>Aplicações web, integrações e automações para operações reais.</strong><br />
-  Full-stack · E-commerce · Backend · APIs
+  <strong>Backend e full-stack: integrações, APIs e automações para operações reais.</strong><br />
+  TypeScript · Node.js · Python
 </p>
 
 <p align="center">
   <a href="https://pedrobragabes.com">Portfólio</a> ·
   <a href="https://www.linkedin.com/in/pedrobragabes/">LinkedIn</a> ·
   <a href="mailto:pedrobraga855@gmail.com">E-mail</a> ·
-  <a href="#projetos-em-destaque">Projetos</a>
+  <a href="./README.en.md">English</a>
 </p>
 
 ## Sobre mim
 
-Sou Software Engineer na **AquaFlora AgroShop**, fundador da **BragaCode** e estudante de **Engenharia de Computação na UNIVESP**. Desenvolvo aplicações, integrações e automações que conectam operações reais ao ambiente digital — de sistemas legados e estoque a e-commerce, APIs, painéis e aplicações internas.
+Sou Software Engineer na **AquaFlora AgroShop** e estudante de **Engenharia de Computação na UNIVESP**. Trabalho com **TypeScript, Node.js e Python**: integro sistemas, crio APIs e automatizo as rotinas de uma operação real de e-commerce e varejo.
 
-Trabalho principalmente com **TypeScript, React/Next.js, Node.js e Python**, com atenção à integridade de dados, autenticação, testes, observabilidade e manutenção.
+Também sou fundador da **BragaCode**, marca com a qual atendo clientes de sites, lojas virtuais e integrações.
 
-## Projetos em destaque
+## Projetos
 
-### [AquaFlora Stock Sync](https://github.com/pedrobragabes/aquaflora-stock-sync)
-**Status: uso operacional**
+### AquaFlora Stock Sync: integração ERP → WooCommerce
+**Em uso.** O ERP legado da loja não tem API. O fornecedor habilitou uma exportação em CSV a cada 2 horas, e este script em Python converte o arquivo (cerca de 3.800 SKUs, em segundos) e publica as alterações de preço e estoque pela API REST do WooCommerce, sem intervenção manual.
 
-**Integração entre ERP legado e WooCommerce.** Sincroniza preços e estoque do Athos com a loja virtual, preservando o conteúdo do catálogo.
-
-- Modo LITE restrito a produtos existentes, simulação antes da execução e proteção de edições manuais.
-- Automação no Windows, registros de execução e tratamento de dados de catálogo.
+- Dry run, sincronização seletiva (modo LITE), logs de execução e alertas automáticos.
+- Corrige abreviações e acentuação quebrada nos nomes dos produtos.
 
 `Python` `WooCommerce REST API` `SQLite` `PowerShell`
 
-### Commerce Agent
-**Status: em desenvolvimento · Repositório privado**
+[Repositório](https://github.com/pedrobragabes/aquaflora-stock-sync)
 
-**Motor de comércio conversacional para WhatsApp Business.** Arquitetura que separa o canal de mensagens, o catálogo e a orquestração de IA, com integração planejada à API oficial da Meta.
+### PromoGames: WordPress → Next.js com CMS headless
+**Em produção** em [promogamesbr.com](https://promogamesbr.com). Trabalho freelance: migração de um portal de promoções e notícias de games para Next.js e TypeScript, mantendo o WordPress como CMS headless para a redação continuar publicando como antes.
 
-- Webhooks, filas por conversa, idempotência e transferência para atendimento humano.
-- Respostas sobre produtos condicionadas a dados de catálogo; a LLM não é fonte de preço ou estoque. Integrações externas e piloto ainda em validação, sem operação em produção.
+- Plugins próprios: prévia de matérias, sincronização do login de admin e painel para editar a home e as notícias e ver métricas.
+- Testes automatizados no GitHub Actions a cada push. PageSpeed acima de 95 nas quatro categorias (desktop).
 
-`TypeScript` `Node.js` `PostgreSQL` `Redis` `BullMQ` `APIs` `LLMs`
+`TypeScript` `Next.js` `WordPress (headless)` `GitHub Actions`
 
-### [AquaTV](https://github.com/pedrobragabes/AquaFloraTV)
-**Status: MVP instalado · Validação operacional**
+### AquaTV: gestão de conteúdo para Android TV
+**Em uso pela equipe.** Sistema para programar mídias e playlists nas TVs da loja. Substituiu uma solução paga de terceiros.
 
-**Gestão de conteúdo para as TVs da loja.** Reúne dashboard, API e aplicativo Android TV para organizar mídias, playlists e programação na rede local.
-
+- Painel em Next.js, API em Express e app Android TV em React Native (Expo).
 - Player com cache e reprodução offline, monitoramento de dispositivos e recuperação de falhas.
-- MVP instalado em dispositivo físico, com validações operacionais de go-live em andamento.
 
-`TypeScript` `Next.js` `Express` `Prisma` `SQLite` `React Native / Expo`
+`TypeScript` `Next.js` `Express` `Prisma` `SQLite` `React Native / Expo` `Kotlin`
 
-### [JoystickNights](https://github.com/pedrobragabes/JoysticKnights)
-**Status: ativo · Evolução do frontend headless**
+[Repositório](https://github.com/pedrobragabes/AquaFloraTV)
 
-**Plataforma editorial própria sobre games.** Portal que criei e mantenho desde 2020, conectando desenvolvimento web e produção de conteúdo.
-
-- Frontend em Next.js integrado ao WordPress como CMS headless.
-- Experiência com publicação editorial, customizações e evolução da arquitetura do portal.
+### JoysticKnights: portal de notícias de games
+Portal que criei e mantenho no ar desde 2020. Frontend em Next.js integrado ao WordPress como CMS headless.
 
 `TypeScript` `Next.js` `React` `Tailwind CSS` `WordPress`
 
-## Atividade no GitHub
+[Repositório](https://github.com/pedrobragabes/JoysticKnights)
 
-<p align="center">
-  <a href="https://github.com/pedrobragabes?tab=repositories">
-    <img height="170" src="https://readme-stats-github.pages.dev/api?username=pedrobragabes&amp;show_icons=true&amp;include_all_commits=true&amp;theme=github_dark&amp;hide_border=true" alt="Estatísticas públicas do GitHub: commits, pull requests, estrelas, repositórios e rank" />
-  </a>
-</p>
+## Outros projetos
 
-[Ver o histórico de contribuições no GitHub](https://github.com/pedrobragabes?tab=overview)
+- **[Braga Commerce](https://github.com/pedrobragabes/Braga-Commerce)** (beta): e-commerce para pequenos comércios, com Next.js, PostgreSQL, Supabase, reserva de estoque, Mercado Pago e painel administrativo.
+- **Commerce Agent** (em desenvolvimento, repositório privado): atendimento por WhatsApp Business com catálogo e IA. Ainda sem operação em produção.
+- **[Estudos UNIVESP](https://github.com/pedrobragabes/Estudos-UNIVESP)**: organizador acadêmico para disciplinas, notas e prazos, com Next.js e Cloudflare D1.
+- **[BragaCode](https://github.com/pedrobragabes/BragaCode)**: site da marca, em Next.js.
+- **Homelab**: servidor próprio com Proxmox em hardware reaproveitado, com VMs, containers, backups e monitoramento.
 
-<sub>Cartão gerado por serviço externo; os números podem variar conforme a cobertura e a atualização. O histórico de contribuições também está disponível diretamente no GitHub.</sub>
+## Tecnologias
 
-## Tecnologias e prática
-
-| Área | Tecnologias |
+| Contexto | Tecnologias |
 | --- | --- |
-| Interfaces | React, Next.js, TypeScript, JavaScript, Tailwind CSS |
-| Backend e integrações | Node.js, Express, Python, APIs REST, WordPress e WooCommerce |
-| Dados | PostgreSQL, SQLite, MySQL, Redis, Prisma e Supabase |
-| Engenharia e entrega | Git, GitHub Actions, Docker, Vitest e Playwright |
-| Infraestrutura e laboratório | Linux, Nginx, Proxmox e Cloudflare Workers |
-
-Na prática, me interesso por **contratos de API, consistência de estoque, controle de acesso, processamento idempotente e recuperação de falhas** — detalhes que fazem diferença quando o software passa a apoiar uma operação.
-
-## Outros projetos e iniciativas
-
-- **[BragaCode](https://github.com/pedrobragabes/BragaCode)** — desenvolvimento de software para pequenas empresas, com foco em aplicações web, integrações, automação e infraestrutura.
-- **[Braga Commerce](https://github.com/pedrobragabes/Braga-Commerce)** · **Beta** — e-commerce para pequenos comércios, com Next.js, PostgreSQL, Supabase, reserva de estoque, Mercado Pago e painel administrativo. Acesso protegido durante a preparação para lançamento.
-- **[Estudos UNIVESP](https://github.com/pedrobragabes/Estudos-UNIVESP)** — organizador acadêmico para disciplinas, atividades, notas e prazos, com Next.js e Cloudflare D1.
-- **CadastraFácil** — produto próprio em desenvolvimento para simplificar o cadastro de produtos em pequenas empresas.
-- **HomeLab** — ambiente de prática com virtualização, containers, redes, deploys, backups e monitoramento.
+| Usadas em produção, no trabalho | TypeScript, JavaScript, Python, Node.js, Express, Fastify, React, Next.js, React Native (Expo), WordPress e WooCommerce, MySQL, SQLite, Prisma, Docker, GitHub Actions |
+| Usadas em projetos pessoais | PostgreSQL, Supabase, Redis e BullMQ, Cloudflare (D1 e Workers), Tailwind CSS |
+| Infraestrutura | Linux, Proxmox |
 
 ## Formação
 
-**Bacharelado em Engenharia de Computação — UNIVESP**<br />
-2025–2030 · Em andamento
-
-**Idiomas:** português nativo · inglês avançado, nível C1 (EF SET).
+**Bacharelado em Engenharia de Computação, UNIVESP** · 2025–2030 · Em andamento
+**Idiomas:** português nativo · inglês avançado, nível C1 (EF SET)
 
 ## Contato
 
-Aberto a projetos de desenvolvimento, integrações e oportunidades em Engenharia de Software.
+Aberto a vagas de backend e full-stack, no Brasil ou em equipes internacionais.
 
 **[Portfólio](https://pedrobragabes.com)** · **[LinkedIn](https://www.linkedin.com/in/pedrobragabes/)** · **[pedrobraga855@gmail.com](mailto:pedrobraga855@gmail.com)**
