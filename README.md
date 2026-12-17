@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./media/profile-banner.svg" alt="Pedro Braga — Software Engineer" width="100%" />
+  <img src="./media/profile-banner.png" alt="Pedro Braga — Software Engineer" width="100%" />
 </p>
 
 <p align="center">
